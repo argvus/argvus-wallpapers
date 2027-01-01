@@ -1,10 +1,10 @@
 # Maintainer: William C. Canin
 pkgname=argvus-wallpapers
-pkgver=0.1.0
+pkgver=0.1.1
 pkgrel=1
 pkgdesc="ARGVUS desktop wallpapers for the default theme set."
 arch=('any')
-url=""
+url="https://github.com/argvus/argvus-wallpapers"
 license=('GPL-3.0-only')
 depends=(
   'argvus'
